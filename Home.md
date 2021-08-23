@@ -2,7 +2,7 @@
 
 * ## Version Overview
 1. Main Branch (Version 0.01)
-    * Command prefix = ,
+    * Command prefix = `,`
     * Commands:
         * help
             * Usage: `,help`
@@ -14,8 +14,9 @@
             * Usage: `,dice`
             * Description: Outputs a number between 1 and 6.
 2. Version 0.02
-    * Command prefix = nb.
+    * Command prefix = `nb.`
     * Commands:
         * Example command
             * Usage: `nb.example <parameter>`
+            * Parameter values: `option_one`, `option_two`, `option_three`
             * Description: Command documentation example.
