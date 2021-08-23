@@ -5,17 +5,17 @@
     * Command prefix = ,
     * Commands:
         * help
-            * Usage: ,help
+            * Usage: `,help`
             * Description: Outputs placeholder for an actual help command.
         * ping
-            * Usage: ,ping
+            * Usage: `,ping`
             * Description: Outputs "pong" and bot's ping in milliseconds.
         * dice
-            * Usage: ,dice
+            * Usage: `,dice`
             * Description: Outputs a number between 1 and 6.
 2. Version 0.02
     * Command prefix = nb.
     * Commands:
         * Example command
-            * Usage nb.example <parameter>
+            * Usage: `nb.example <parameter>`
             * Description: Command documentation example.
