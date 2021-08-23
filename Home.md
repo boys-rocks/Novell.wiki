@@ -1,7 +1,7 @@
 # Nuub-Bot Wiki
 
 * ## Version Overview
-1. Main Branch
+1. Main Branch (Version 0.01)
     * Command prefix = ,
     * Commands:
         * ,help
