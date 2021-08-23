@@ -4,8 +4,18 @@
 1. Main Branch (Version 0.01)
     * Command prefix = ,
     * Commands:
-        * ,help
+        * help
+            * Usage: ,help
+            * Description: Outputs placeholder for an actual help command.
+        * ping
+            * Usage: ,ping
+            * Description: Outputs "pong" and bot's ping in milliseconds.
+        * dice
+            * Usage: ,dice
+            * Description: Outputs a number between 1 and 6.
 2. Version 0.02
     * Command prefix = nb.
     * Commands:
-        * nb.help
+        * Example command
+            * Usage nb.example <parameter>
+            * Description: Command documentation example.
