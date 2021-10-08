@@ -22,7 +22,7 @@
             * Parameter values: `option_one`, `option_two`, `option_three`
             * Description: Command documentation example.
 
-3. Version 0.02
+3. Version 0.03
     * Command prefix = `nv.`
     * Commands:
         * Example command
