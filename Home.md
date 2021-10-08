@@ -1,7 +1,7 @@
 # NOVELL Wiki
 
 * ## Version Overview
-1. Main Branch (Version 0.01)
+1. Version 0.01
     * Command prefix = `,`
     * Commands:
         * help
